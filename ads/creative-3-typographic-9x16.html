@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Criativo 3 — Tipográfico 9:16</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#060605;
+    --stone:#7d7a74;
+    --fog:#c9c5bd;
+    --paper:#f3f0ea;
+    --accent:#a79a90;
+    --accent-bright:#c9b8a8;
+    --line:rgba(243,240,234,0.16);
+    --whatsapp:#25D366;
+    --font-display:'Cormorant Garamond', 'Times New Roman', serif;
+    --font-body:'Jost', 'Helvetica Neue', Arial, sans-serif;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html,body{width:1080px; height:1920px; overflow:hidden; background:var(--ink);}
+  body{font-family:var(--font-body);}
+
+  .canvas{
+    position:relative;
+    width:1080px;
+    height:1920px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    padding:120px 100px 100px;
+  }
+  .glow{
+    position:absolute;
+    top:-120px; left:50%;
+    width:1060px; height:1060px;
+    transform:translateX(-50%);
+    background:radial-gradient(circle, rgba(167,154,144,0.24) 0%, rgba(167,154,144,0) 70%);
+    pointer-events:none;
+  }
+
+  .logo{
+    position:relative;
+    display:flex;
+    align-items:baseline;
+    gap:10px;
+  }
+  .wordmark{
+    font-weight:600;
+    font-size:50px;
+    color:var(--paper);
+    display:inline-flex;
+    align-items:baseline;
+    letter-spacing:0.01em;
+  }
+  .subword{
+    font-size:16px;
+    letter-spacing:0.5em;
+    color:var(--stone);
+    font-weight:500;
+  }
+  .dial{
+    width:32px; height:32px;
+    border-radius:50%;
+    border:2.6px solid var(--paper);
+    position:relative;
+    display:inline-block;
+    margin:0 3px;
+    transform:translateY(-3px);
+  }
+  .dial::before,.dial::after{
+    content:'';
+    position:absolute;
+    background:var(--paper);
+  }
+  .dial::before{width:2.3px; height:9px; top:4.5px; left:50%; transform:translateX(-50%);}
+  .dial::after{width:7px; height:2.3px; top:50%; left:15px; transform-origin:left center; transform:translateY(-50%) rotate(20deg);}
+
+  .eyebrow-pill{
+    position:relative;
+    margin-top:46px;
+    background:rgba(167,154,144,0.18);
+    border:1px solid rgba(201,184,168,0.55);
+    color:var(--accent-bright);
+    font-size:23px;
+    font-weight:600;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    padding:12px 30px;
+    border-radius:34px;
+  }
+
+  .headline{
+    position:relative;
+    font-family:var(--font-display);
+    font-weight:600;
+    font-size:106px;
+    line-height:1.1;
+    color:var(--paper);
+    text-align:center;
+    margin-top:78px;
+    max-width:920px;
+  }
+  .headline em{
+    font-style:italic;
+    color:var(--accent-bright);
+  }
+  .sub{
+    position:relative;
+    margin-top:40px;
+    font-size:36px;
+    font-weight:400;
+    color:var(--fog);
+    text-align:center;
+    max-width:700px;
+  }
+
+  .proof{
+    position:relative;
+    margin-top:84px;
+    display:flex;
+    align-items:center;
+    gap:24px;
+  }
+  .proof .stack{
+    display:flex;
+  }
+  .proof .stack img{
+    width:100px; height:100px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid var(--ink);
+    outline:1.5px solid var(--line);
+    margin-left:-26px;
+  }
+  .proof .stack img:first-child{margin-left:0;}
+  .proof .caption{
+    font-size:25px;
+    color:var(--stone);
+    max-width:280px;
+    line-height:1.3;
+    text-align:left;
+  }
+  .proof .caption strong{color:var(--fog); font-weight:600;}
+
+  .badges{
+    position:relative;
+    display:flex;
+    gap:16px;
+    margin-top:76px;
+  }
+  .badges span{
+    border:1px solid var(--line);
+    color:var(--fog);
+    font-size:22px;
+    letter-spacing:0.03em;
+    padding:13px 26px;
+    border-radius:30px;
+  }
+
+  .cta-pill{
+    position:relative;
+    margin-top:70px;
+    display:inline-flex;
+    align-items:center;
+    gap:18px;
+    background:var(--whatsapp);
+    color:#ffffff;
+    font-weight:700;
+    font-size:39px;
+    padding:30px 56px;
+    border-radius:10px;
+    box-shadow:0 20px 50px rgba(37,211,102,0.4);
+  }
+  .cta-pill svg{width:44px; height:44px;}
+
+  .legal{
+    position:relative;
+    margin-top:56px;
+    font-size:20px;
+    color:var(--stone);
+    text-align:center;
+    max-width:720px;
+    line-height:1.5;
+  }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="glow"></div>
+
+    <div class="logo">
+      <span class="wordmark">chron<span class="dial"></span></span>
+      <span class="subword">TIME</span>
+    </div>
+    <div class="eyebrow-pill">Grupo oficial do sorteio</div>
+
+    <div class="headline">Seu nome pode ser o <em>próximo sorteado</em>.</div>
+    <div class="sub">Entre no grupo oficial da Chrono Time no WhatsApp e concorra.</div>
+
+    <div class="proof">
+      <div class="stack">
+        <img src="../img/square/datejust-blue.jpg" alt="">
+        <img src="../img/square/daytona-blue.jpg" alt="">
+        <img src="../img/square/gmt-rootbeer.jpg" alt="">
+      </div>
+      <div class="caption"><strong>Relógios reais</strong> em disputa no sorteio</div>
+    </div>
+
+    <div class="badges">
+      <span>Gratuito</span>
+      <span>Sem pegadinha</span>
+      <span>Vagas limitadas</span>
+    </div>
+
+    <div class="cta-pill">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.52 0-10 4.48-10 10 0 1.77.46 3.45 1.26 4.9L2 22l5.25-1.38a9.96 9.96 0 0 0 4.79 1.22h.01c5.52 0 10-4.48 10-10s-4.48-9.84-10-9.84Zm0 18.17h-.01a8.3 8.3 0 0 1-4.24-1.16l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.27-4.4c0-4.58 3.73-8.3 8.32-8.3 2.22 0 4.3.87 5.88 2.45a8.26 8.26 0 0 1 2.43 5.86c0 4.58-3.74 8.26-8.32 8.26Zm4.56-6.2c-.25-.12-1.47-.72-1.7-.81-.23-.08-.4-.12-.56.13-.17.25-.65.81-.8.97-.14.17-.3.19-.55.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.39-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.3.37-.44.12-.15.16-.25.25-.42.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.6.13.17 1.77 2.71 4.3 3.8.6.26 1.07.42 1.44.53.6.19 1.15.17 1.59.1.49-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.07-.11-.23-.17-.48-.29Z"/></svg>
+      Garantir minha vaga no grupo
+    </div>
+
+    <div class="legal">Conteúdo promocional independente da Chrono Time, sem vínculo com WhatsApp ou Meta.</div>
+  </div>
+</body>
+</html>

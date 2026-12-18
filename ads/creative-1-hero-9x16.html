@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Criativo 1 — Hero 9:16</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#060605;
+    --stone:#7d7a74;
+    --fog:#c9c5bd;
+    --paper:#f3f0ea;
+    --accent:#a79a90;
+    --accent-bright:#c9b8a8;
+    --whatsapp:#25D366;
+    --font-display:'Cormorant Garamond', 'Times New Roman', serif;
+    --font-body:'Jost', 'Helvetica Neue', Arial, sans-serif;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html,body{width:1080px; height:1920px; overflow:hidden; background:var(--ink);}
+  body{font-family:var(--font-body);}
+
+  .canvas{
+    position:relative;
+    width:1080px;
+    height:1920px;
+  }
+  .photo{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:50% 50%;
+  }
+  .scrim-top{
+    position:absolute;
+    top:0; left:0; right:0;
+    height:460px;
+    background:linear-gradient(180deg, rgba(4,4,3,0.9) 0%, rgba(4,4,3,0.5) 60%, rgba(4,4,3,0) 100%);
+  }
+  .scrim-bottom{
+    position:absolute;
+    bottom:0; left:0; right:0;
+    height:900px;
+    background:linear-gradient(0deg, rgba(4,4,3,0.97) 0%, rgba(4,4,3,0.88) 38%, rgba(4,4,3,0) 100%);
+  }
+
+  .top-bar{
+    position:absolute;
+    top:140px; left:0; right:0;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:20px;
+  }
+  .logo{
+    display:flex;
+    align-items:baseline;
+    gap:10px;
+  }
+  .wordmark{
+    font-weight:600;
+    font-size:56px;
+    color:var(--paper);
+    display:inline-flex;
+    align-items:baseline;
+    letter-spacing:0.01em;
+  }
+  .subword{
+    font-size:17px;
+    letter-spacing:0.5em;
+    color:var(--fog);
+    font-weight:500;
+  }
+  .dial{
+    width:36px; height:36px;
+    border-radius:50%;
+    border:2.8px solid var(--paper);
+    position:relative;
+    display:inline-block;
+    margin:0 3px;
+    transform:translateY(-3px);
+  }
+  .dial::before,.dial::after{
+    content:'';
+    position:absolute;
+    background:var(--paper);
+  }
+  .dial::before{width:2.6px; height:11px; top:5px; left:50%; transform:translateX(-50%);}
+  .dial::after{width:8px; height:2.6px; top:50%; left:17px; transform-origin:left center; transform:translateY(-50%) rotate(20deg);}
+
+  .eyebrow-pill{
+    background:rgba(167,154,144,0.18);
+    border:1px solid rgba(201,184,168,0.55);
+    color:var(--accent-bright);
+    font-size:23px;
+    font-weight:600;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    padding:12px 30px;
+    border-radius:34px;
+  }
+
+  .bottom-content{
+    position:absolute;
+    bottom:160px;
+    left:88px;
+    right:88px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    gap:34px;
+  }
+  .headline{
+    font-family:var(--font-display);
+    font-weight:600;
+    font-size:84px;
+    line-height:1.1;
+    color:var(--paper);
+  }
+  .headline em{
+    font-style:italic;
+    color:var(--accent-bright);
+  }
+  .sub{
+    font-size:33px;
+    font-weight:400;
+    color:var(--fog);
+    max-width:820px;
+  }
+  .cta-pill{
+    display:inline-flex;
+    align-items:center;
+    gap:18px;
+    background:var(--whatsapp);
+    color:#ffffff;
+    font-weight:700;
+    font-size:37px;
+    padding:30px 54px;
+    border-radius:10px;
+    box-shadow:0 18px 46px rgba(37,211,102,0.4);
+  }
+  .cta-pill svg{width:42px; height:42px;}
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="photo" src="../img/daytona-blue.jpg" alt="">
+    <div class="scrim-top"></div>
+    <div class="scrim-bottom"></div>
+
+    <div class="top-bar">
+      <div class="logo">
+        <span class="wordmark">chron<span class="dial"></span></span>
+        <span class="subword">TIME</span>
+      </div>
+      <div class="eyebrow-pill">Sorteio Exclusivo</div>
+    </div>
+
+    <div class="bottom-content">
+      <div class="headline">Concorra a um relógio<br>de <em>alta relojoaria</em></div>
+      <div class="sub">Participação 100% gratuita, direto no grupo do WhatsApp.</div>
+      <div class="cta-pill">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.52 0-10 4.48-10 10 0 1.77.46 3.45 1.26 4.9L2 22l5.25-1.38a9.96 9.96 0 0 0 4.79 1.22h.01c5.52 0 10-4.48 10-10s-4.48-9.84-10-9.84Zm0 18.17h-.01a8.3 8.3 0 0 1-4.24-1.16l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.27-4.4c0-4.58 3.73-8.3 8.32-8.3 2.22 0 4.3.87 5.88 2.45a8.26 8.26 0 0 1 2.43 5.86c0 4.58-3.74 8.26-8.32 8.26Zm4.56-6.2c-.25-.12-1.47-.72-1.7-.81-.23-.08-.4-.12-.56.13-.17.25-.65.81-.8.97-.14.17-.3.19-.55.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.39-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.3.37-.44.12-.15.16-.25.25-.42.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.6.13.17 1.77 2.71 4.3 3.8.6.26 1.07.42 1.44.53.6.19 1.15.17 1.59.1.49-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.07-.11-.23-.17-.48-.29Z"/></svg>
+        Entre no grupo agora
+      </div>
+    </div>
+  </div>
+</body>
+</html>
