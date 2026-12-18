@@ -12,14 +12,12 @@
     });
   }
 
-  // Log WhatsApp CTA clicks to the console so it's easy to wire up
-  // a pixel/analytics event here later without touching the markup.
-  document.querySelectorAll('[data-whatsapp-cta]').forEach(function (link) {
-    link.addEventListener('click', function () {
-      if (window.fbq) {
-        window.fbq('track', 'Lead');
-      }
-      console.log('WhatsApp CTA clicked');
-    });
+  // Delegated listener so any WhatsApp group link (current or future) fires a Lead event.
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest('a[href*="chat.whatsapp.com"]');
+    if (!link) return;
+    if (window.fbq) {
+      window.fbq('track', 'Lead', { content_name: 'Grupo WhatsApp Chrono' });
+    }
   });
 })();
