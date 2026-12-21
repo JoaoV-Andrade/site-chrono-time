@@ -61,43 +61,13 @@ body{
   position:relative;
   z-index:1;
   display:flex;
-  align-items:baseline;
   justify-content:center;
-  gap:6px;
 }
-.logo .wordmark{
-  font-weight:600;
-  font-size:38px;
-  letter-spacing:0.01em;
-  color:var(--paper);
-  display:inline-flex;
-  align-items:baseline;
+.logo img{
+  height:46px;
+  width:auto;
+  display:block;
 }
-.logo .subword{
-  font-size:12px;
-  letter-spacing:0.5em;
-  color:var(--stone);
-  font-weight:500;
-}
-.dial{
-  width:25px;
-  height:25px;
-  border-radius:50%;
-  border:2px solid var(--paper);
-  position:relative;
-  display:inline-block;
-  margin:0 2px;
-  transform:translateY(-2px);
-}
-.hand{
-  position:absolute;
-  left:50%;
-  top:50%;
-  background:var(--paper);
-  transform-origin:50% 100%;
-}
-.hand-hour{width:2px; height:6px; margin-left:-1px; margin-top:-6px;}
-.hand-minute{width:1.4px; height:9px; margin-left:-0.7px; margin-top:-9px;}
 
 /* ---------- hero (the one screen) ---------- */
 .hero{
@@ -250,7 +220,7 @@ body{
   .screen{gap:14px;}
   .hero{gap:9px;}
   .hero .lede{font-size:14px;}
-  .logo .wordmark{font-size:30px;}
+  .logo img{height:36px;}
   .gallery-track img{width:92px; height:92px;}
   .btn-cta{padding:17px 22px; font-size:16.5px;}
 }
@@ -269,6 +239,5 @@ body{
 }
 
 @media (prefers-reduced-motion: reduce){
-  .hand{transition:none !important;}
   .btn-cta{animation:none;}
 }
